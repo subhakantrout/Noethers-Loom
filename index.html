@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noether's Loom | Synthetic Reality Engine</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono&display=swap" rel="stylesheet">
+    <script type="importmap">
+        {
+            "imports": {
+                "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+                "three/addons/": "https://unpkg.com/three@0.160.0/examples/jsm/"
+            }
+        }
+    </script>
+</head>
+<body>
+    <div id="app-container">
+        <aside id="sidebar">
+            <div class="brand">NOETHER'S LOOM</div>
+            
+            <div class="input-section">
+                <label for="lagrangian-input">Define Universe Lagrangian (L)</label>
+                <textarea id="lagrangian-input" placeholder="e.g. L = 1/2 m v^2 - V(x)... or describe a symmetry.">L = 1/2 * m * v^2 - k * x^2</textarea>
+                <button id="synthesize-btn">Synthesize Reality</button>
+            </div>
+
+            <div class="input-section">
+                <label>Gemma 4 Analysis</label>
+                <div id="oracle-response">
+                    Waiting for mathematical input to weave reality...
+                </div>
+            </div>
+
+            <div class="stat-card" id="status-indicator">
+                SYSTEM READY
+            </div>
+        </aside>
+
+        <main id="canvas-container">
+            <div id="three-canvas"></div>
+            
+            <div class="overlay-controls">
+                <div class="stat-card">Symmetry: U(1) Detected</div>
+                <div class="stat-card">Conserved: Energy</div>
+            </div>
+        </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+</body>
+</html>
